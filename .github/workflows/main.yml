@@ -1,15 +1,11 @@
 name: CI
 
-on:
-  push:
-    branches: [ master, dev, ci_testing, bb_next ]
-  pull_request:
-    branches: [ master ]
+on: push
 
 jobs:
 
   build-linux:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
